@@ -286,7 +286,8 @@ const S={round:1,water:1,roof:1,equip:1,color:'#EDE5D3',cname:'Eggshell'};const 
 const vi=()=>(S.round?0:2)+(S.water?0:1);
 const partner=k=>[2,3,4,5].every(j=>!I[k][j]);
 const avail=k=>I[k][2+vi()]>0;
-const on=k=>pref[k]&&avail(k);
+const fixed=k=>k===0||I[k][0]==='Logistics';
+const on=k=>(fixed(k)||pref[k])&&avail(k);
 const anyOn=g=>I.some((r,k)=>r[0]===g&&on(k));
 const total=()=>I.reduce((a,r,k)=>a+(on(k)?r[2+vi()]:0),0);
 const vname=()=>V[vi()][1];
@@ -295,8 +296,8 @@ groups.forEach(g=>{h+=`<tr class="grp"><td colspan="3">${esc(g)}</td></tr>`;let 
 I.forEach((r,k)=>{if(r[0]!==g)return;const p=r[2+i];
 if(partner(k)){h+=`<tr class="na"><td></td><td>${esc(r[1])}<span class="note">${esc(r[6]||'')}</span></td><td class="num via">Via partner</td></tr>`;return;}
 const a=avail(k),o=on(k);if(o)st+=p;
-const why=a?'':(S.water?'Only for the variant without water':'Needs a water connection');const nt=why||r[6]||'';
-h+=`<tr class="${a?(o?'':'off'):'na'}"><td><input type="checkbox" id="c${k}" data-k="${k}" ${o?'checked':''} ${a?'':'disabled'}></td><td><label for="c${k}">${esc(r[1])}${nt?`<span class="note">${esc(nt)}</span>`:''}</label></td><td class="num">${a?f(p):'–'}</td></tr>`;});
+const fx=fixed(k),why=a?(fx?'Always included':''):(S.water?'Only for the variant without water':'Needs a water connection');const nt=why||r[6]||'';
+h+=`<tr class="${a?(o?'':'off'):'na'}"><td><input type="checkbox" id="c${k}" data-k="${k}" ${o?'checked':''} ${a&&!fx?'':'disabled'}></td><td><label for="c${k}">${esc(r[1])}${nt?`<span class="note">${esc(nt)}</span>`:''}</label></td><td class="num">${a?f(p):'–'}</td></tr>`;});
 h+=`<tr class="sub"><td></td><td>Subtotal ${esc(g.toLowerCase())}</td><td class="num">${f(st)}</td></tr>`;});
 h+=`<tr class="tot red"><td></td><td>Total of your selection</td><td class="num">${f(total())}</td></tr></tbody>`;
 document.getElementById('items').innerHTML=h;}
