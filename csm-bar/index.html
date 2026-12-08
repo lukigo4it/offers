@@ -101,7 +101,7 @@ h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:18px}h3{font-size:15px;letter-
   <div class="wrap">
     <h2>Four variants at a glance</h2>
     <div class="figs" id="figs"></div>
-    <p style="color:var(--mut);font-size:14px;margin:12px 0 0">All figures in CHF, excluding VAT. Transport, installation and project management are included in every figure. The rectangular variants cost less because they use straight panels, a simpler counter cut and a simpler roof.</p>
+    <p style="color:var(--mut);font-size:14px;margin:12px 0 0">All figures in CHF, excluding VAT. Base platform, installation, winter cover and project management are included in every figure. Freezer and glass washer are optional. The rectangular variants cost less because they use flat panels and a simpler roof.</p>
   </div>
 </section>
 
@@ -167,20 +167,20 @@ table.items{width:100%;border-collapse:collapse;font-size:14px}
     <h2>Materials and scope</h2>
     <div class="cols">
       <div><h3>Materials and finishes</h3><ul>
-        <li>Substructure: hot-dip galvanised, powder-coated steel frame in transportable segments (max. approx. 2.3 m wide), adjustable feet</li>
-        <li>Cladding: Tricoya acetylated exterior MDF, dimensionally stable, 2K PU satin paint in eggshell or any standard RAL / NCS colour, all edges sealed</li>
-        <li>Guest counter: sintered stone (Dekton or Neolith), UV-stable, heat and scratch resistant</li>
-        <li>Work area: stainless steel throughout, for hospitality hygiene and daily cleaning</li>
-        <li>Roof: painted aluminium composite on steel columns, with drainage and LED edge lighting</li>
-        <li>Branding: Château Sainte Marguerite logo and floral motifs, screen print or exterior film with clear coat</li>
+        <li>Base: fixed platform on a galvanised steel frame with levelling feet and WPC decking; power and water run underneath</li>
+        <li>Frame: aluminium system profiles screwed to the platform, light and corrosion-free; roof columns in steel, anchored in the platform</li>
+        <li>Cladding: aluminium composite panels (Dibond), curved for the oval, printed in eggshell or any colour, with Château Sainte Marguerite branding</li>
+        <li>Guest counter: compact HPL, exterior grade, scratch and weather resistant</li>
+        <li>Work area: standard stainless steel gastro modules, for hospitality hygiene and daily cleaning</li>
+        <li>Built to stay on site for 2–4 years and be covered in winter</li>
       </ul></div>
       <div><h3>Included</h3><ul>
         <li>Planning, detailed design and workshop drawings</li>
-        <li>Production of structure, cladding, counter and back-bar</li>
+        <li>Base platform, frame, cladding with branding print, counter and back-bar</li>
         <li>Electrical installation inside the bar (distribution board with RCD, sockets)</li>
         <li>Plumbing inside the bar to one connection point (water variants)</li>
         <li>Equipment as listed, in the "complete" figures</li>
-        <li>Transport, installation and dismantling, project management</li>
+        <li>Transport, one-time installation, winter cover, project management</li>
       </ul></div>
       <div class="x"><h3>Not included</h3><ul>
         <li>Site connections up to the bar: power (CEE 32 A), water, sewage</li>
@@ -188,7 +188,7 @@ table.items{width:100%;border-collapse:collapse;font-size:14px}
         <li>Eichhof tap system and keg supply (usually provided by the brewery)</li>
         <li>Coffee machine (usually via coffee supplier; purchase approx. CHF 8,000–15,000)</li>
         <li>Bar stools, glassware, small bar tools</li>
-        <li>Winter storage</li>
+        <li>Freezer and glass washer (available as options)</li>
       </ul></div>
     </div>
   </div>
@@ -207,7 +207,7 @@ table.items{width:100%;border-collapse:collapse;font-size:14px}
     <h2>Timeline</h2>
     <div class="tl">
       <div><b>3–4 wks</b><span>Planning, site visit, design approval</span></div>
-      <div><b>8–10 wks</b><span>Production in our workshop</span></div>
+      <div><b>6–8 wks</b><span>Production in our workshop</span></div>
       <div><b>2–3 days</b><span>Delivery and installation on site</span></div>
       <div><b>End Feb</b><span>Latest order date for a May opening</span></div>
     </div>
@@ -218,7 +218,7 @@ table.items{width:100%;border-collapse:collapse;font-size:14px}
       <li>Water and power on site: are connections available close to the bar position?</li>
       <li>Should the glass washer be included? The brief mentions glasses washed outside the bar.</li>
       <li>Will Eichhof provide the tap system and cooling, and the coffee supplier the machine?</li>
-      <li>One season or several years, and is winter storage needed?</li>
+      <li>Is a fixed platform possible on the site (lawn or paving), and can it stay for 2–4 years?</li>
     </ol>
   </div>
 </section>
@@ -250,40 +250,42 @@ table.items{width:100%;border-collapse:collapse;font-size:14px}
 {
 const V=[['ow','Oval, with water'],['on','Oval, without water'],['rw','Rectangular, with water'],['rn','Rectangular, without water']];
 const I=[
-['Structure','Planning, detailed design, workshop drawings',4500,4500,3500,3500],
-['Structure','Steel substructure, galvanised and powder-coated, modular segments, levelling feet',9000,9000,7000,7000,'Segments max. approx. 2.3 m wide for truck transport'],
-['Structure','Exterior cladding Tricoya (exterior MDF), 2K PU satin paint, colour of your choice',14000,14000,9000,9000,'Oval: curved panels require more work'],
-['Structure','Guest counter top in sintered stone (Dekton/Neolith), incl. overhang on seating side',9000,9000,6000,6000],
-['Structure','Stainless steel interior: worktops, base units, pull-outs for 50 × 50 glass racks',12000,11000,10000,9000],
-['Structure','Open back-bar (see-through): closed base cabinet, solid side panels fixed to the roof, stone shelves, lockable',4500,4500,4500,4500],
-['Structure','Plinth with stainless steel kick plate',2000,2000,1500,1500],
-['Structure','Foot rail on seating side (4–6 stools)',1200,1200,900,900,'Stools not included'],
-['Structure','Branding: logo and floral motifs, screen print or exterior film with clear coat',3000,3000,3000,3000],
-['Structure','Electrical installation in the bar: distribution board with RCD, sockets, LED',4500,4000,4500,4000,'CEE 32 A supply on site by client'],
-['Structure','Plumbing in the bar: pipes, drainage, one connection point',3500,0,3500,0,'Site connection by client'],
-['Roof (option)','Roof: columns, ring beam, painted aluminium composite skin, drainage',26000,26000,18000,18000],
-['Roof (option)','Structural engineering for wind load, anchoring or ballast',4000,4000,3500,3500],
-['Roof (option)','LED lighting in the roof edge',2500,2500,2000,2000],
-['Equipment','Refrigerated beverage drawers (2–3 units)',5000,5000,5000,5000],
-['Equipment','Under-counter freezer',2000,2000,2000,2000],
+['Structure','Planning, detailed design, workshop drawings',2500,2500,2000,2000],
+['Structure','Base platform: galvanised steel frame on levelling feet, WPC decking, utilities routed underneath',4500,4500,4000,4000,'Levels the ground and anchors the roof'],
+['Structure','Cladding: aluminium composite panels (Dibond), curved or flat, printed in the colour of your choice',5500,5500,4000,4000,'Weatherproof, no repainting needed'],
+['Structure','Guest counter top in compact HPL (e.g. Fundermax), exterior grade',3000,3000,2500,2500],
+['Structure','Work area: standard stainless steel gastro modules with custom worktop, pull-outs for 50 × 50 glass racks',6000,6000,5500,5500],
+['Structure','Open back-bar (see-through): aluminium frame, Dibond side panels, HPL shelves, lockable',2000,2000,2000,2000],
+['Structure','Aluminium system-profile frame, screwed to the platform',6500,6500,5500,5500],
+['Structure','Foot rail on seating side',800,800,800,800,'Stools not included'],
+['Structure','Branding: logo and floral motifs printed on the cladding',1500,1500,1500,1500],
+['Structure','Electrical installation in the bar: distribution board with RCD, sockets, LED',3000,3000,3000,3000,'CEE 32 A supply on site by client'],
+['Structure','Plumbing in the bar: pipes, drainage, one connection point',2500,0,2500,0,'Site connection by client'],
+['Roof (option)','Roof: steel columns anchored in the platform, aluminium frame, Dibond skin, drainage',11500,11500,9000,9000],
+['Roof (option)','Structural engineering for wind load',2000,2000,1800,1800],
+['Roof (option)','LED lighting in the roof edge',1500,1500,1200,1200],
+['Equipment','Refrigerated beverage drawers',3500,3500,3500,3500],
+['Equipment','Under-counter freezer (optional)',2000,2000,2000,2000,'Option, not included in the totals above'],
 ['Equipment','Crushed-ice machine',3500,0,3500,0,'Needs water supply and drainage'],
 ['Equipment','Electric ice crusher for delivered ice cubes',0,1000,0,1000,'Replaces the ice machine without water'],
-['Equipment','Insulated stainless steel ice-cube bin',1500,1500,1500,1500,'Ice cubes delivered externally'],
-['Equipment','Cocktail station: ice well, speed rail, drip area',2500,2500,2500,2500],
-['Equipment','Stainless steel sink with tap',1800,0,1800,0],
-['Equipment','Hand-wash basin with tap',900,0,900,0,'Required for hygiene approval'],
-['Equipment','Glass washer',3500,0,3500,0,'Needs 400 V and drainage'],
-['Equipment','Water heater',900,0,900,0],
+['Equipment','Insulated stainless steel ice-cube bin',1200,1200,1200,1200,'Ice cubes delivered externally'],
+['Equipment','Cocktail station: ice well, speed rail, drip area',1800,1800,1800,1800],
+['Equipment','Stainless steel sink with tap',1500,0,1500,0],
+['Equipment','Hand-wash basin with tap',800,0,800,0,'Required for hygiene approval'],
+['Equipment','Glass washer (optional)',3500,0,3500,0,'Optional: per brief, glasses are washed outside the bar'],
+['Equipment','Water heater',700,0,700,0],
 ['Equipment','Mobile hand-wash station with tank and heater',0,1500,0,1500,'For hygiene approval without water connection'],
-['Equipment','Keg cooling',3500,3500,3500,3500,'Not needed if Eichhof provides an inline cooler'],
+['Equipment','Keg cooling',0,0,0,0,'Inline cooler usually provided by Eichhof'],
 ['Equipment','Eichhof tap system',0,0,0,0,'Usually provided by the brewery, to be confirmed'],
 ['Equipment','Coffee machine',0,0,0,0,'Usually via coffee supplier'],
-['Logistics','Transport workshop – site and return',2500,2500,2500,2500],
-['Logistics','Installation and dismantling on site',4500,4500,3500,3500],
-['Logistics','Project management',5000,5000,5000,5000]];
+['Logistics','Transport and installation on site (once, the bar stays in place)',3500,3500,3000,3000],
+['Logistics','Made-to-measure winter cover',1500,1500,1500,1500,'The bar stays on site and is covered in winter'],
+['Logistics','Project management',3000,3000,3000,3000]];
+
 const f=n=>n.toLocaleString('en-US').replace(/,/g,"'");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const sum=(g,i)=>I.filter(r=>r[0]===g).reduce((a,r)=>a+r[2+i],0);
+const OPT=[15,22];
+const sum=(g,i)=>I.reduce((a,r,k)=>a+(r[0]===g&&!OPT.includes(k)?r[2+i]:0),0);
 const T=V.map((v,i)=>{const s=sum('Structure',i),r=sum('Roof (option)',i),e=sum('Equipment',i),l=sum('Logistics',i);return{s,r,e,l,so:s+l,sr:s+l+r,co:s+l+e,cr:s+l+e+r};});
 
 document.getElementById('figs').innerHTML=V.map((v,i)=>{const t=T[i];return `<div class="fig4"><h3>${esc(v[1])}</h3><div class="lab">Complete with equipment and roof</div><div class="big">CHF ${f(t.cr)}</div>
@@ -292,7 +294,7 @@ document.getElementById('figs').innerHTML=V.map((v,i)=>{const t=T[i];return `<di
 <div class="row"><span>Structure only, without roof</span><span>${f(t.so)}</span></div></div>`}).join('');
 
 const groups=['Structure','Roof (option)','Equipment','Logistics'];
-const S={round:1,water:1,roof:1,equip:1,color:'#EDE5D3',cname:'Eggshell'};const pref=I.map(()=>true);
+const S={round:1,water:1,roof:1,equip:1,color:'#EDE5D3',cname:'Eggshell'};const pref=I.map((r,k)=>!OPT.includes(k));
 const vi=()=>(S.round?0:2)+(S.water?0:1);
 const partner=k=>[2,3,4,5].every(j=>!I[k][j]);
 const avail=k=>I[k][2+vi()]>0;
@@ -337,7 +339,7 @@ if(k==='roof')I.forEach((r,i)=>{if(r[0]==='Roof (option)')pref[i]=!!v;});
 else if(k==='equip')I.forEach((r,i)=>{if(r[0]==='Equipment')pref[i]=!!v;});
 else S[k]=v;render();})));
 document.getElementById('items').addEventListener('change',e=>{const k=e.target.dataset.k;if(k===undefined)return;pref[+k]=e.target.checked;const id=e.target.id;render();const n=document.getElementById(id);if(n)n.focus();});
-document.getElementById('reset').addEventListener('click',()=>{pref.fill(true);S.round=1;S.water=1;S.color='#EDE5D3';S.cname='Eggshell';render();});
+document.getElementById('reset').addEventListener('click',()=>{I.forEach((r,k)=>pref[k]=!OPT.includes(k));S.round=1;S.water=1;S.color='#EDE5D3';S.cname='Eggshell';render();});
 document.getElementById('copy').addEventListener('click',async e=>{const btn=e.currentTarget,i=vi();
 const txt=['Château Sainte Marguerite bar – '+vname(),'Colour: '+S.cname,...I.map((r,k)=>on(k)?`- ${r[1]}: CHF ${f(r[2+i])}`:null).filter(Boolean),'Total: CHF '+f(total())+' excl. VAT'].join('\n');
 try{await navigator.clipboard.writeText(txt);btn.textContent='Copied';}catch(_){btn.textContent='Copy not available';}
@@ -349,7 +351,8 @@ const el=document.getElementById('stage');
 const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;el.appendChild(R.domElement);
 const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(36,1,.1,100);
 sc.add(new THREE.HemisphereLight(0xffffff,0xb5b0a6,.8));const sun=new THREE.DirectionalLight(0xffffff,.75);sun.position.set(5,9,6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7});sc.add(sun);
-const gd=new THREE.Mesh(new THREE.CircleGeometry(11,64).rotateX(-Math.PI/2),new THREE.MeshStandardMaterial({color:0xE2DED6,roughness:1}));gd.receiveShadow=true;sc.add(gd);
+const deck=new THREE.MeshStandardMaterial({color:0x8C8276,roughness:.9});
+const gd=new THREE.Mesh(new THREE.CircleGeometry(11,64).rotateX(-Math.PI/2),new THREE.MeshStandardMaterial({color:0xE2DED6,roughness:1}));gd.receiveShadow=true;gd.position.y=-.14;sc.add(gd);
 const M=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.6},o));
 const paint=M(0xEDE5D3,{roughness:.5}),stone=M(0xF4F1EB,{roughness:.45}),steel=M(0xC3C8CB,{metalness:.6,roughness:.35}),steelD=M(0x9DA3A7,{metalness:.6,roughness:.4}),chrome=M(0xE2E5E7,{metalness:.9,roughness:.15}),dark=M(0x3a3d40,{metalness:.4}),black=M(0x1f1f1f),ice=M(0xF7FBFF,{roughness:.2}),glass=M(0xdfeff2,{transparent:true,opacity:.3,roughness:.05}),bottle=M(0xF0B3A0,{transparent:true,opacity:.9,roughness:.15}),blue=M(0x6FA3D6),white=M(0xF5F5F2);
 const G=new THREE.Group();sc.add(G);
@@ -365,7 +368,7 @@ const t=new THREE.CanvasTexture(c);t.anisotropy=8;return new THREE.MeshStandardM
 const inkFor=h=>{const n=parseInt(h.slice(1),16),l=(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255;return l>.6?'#A0614F':(l>.42?'#5E2A21':'#F2E6DC');};
 window.build3d=()=>{paint.color.set(S.color);[...G.children].forEach(o=>{G.remove(o);o.geometry.dispose();if(o.userData.hl)o.userData.hl.dispose();if(o.userData.gh)o.userData.gh.dispose();});
 const r=S.round,w=r?5.0:4.8,d=r?3.0:2.8;
-T([1,6],()=>ring(w-.08,d-.08,w-.6,d-.6,.1,0,steelD,r));T([1,2],()=>ring(w,d,w-.6,d-.6,1.06,.1,paint,r));T([3],()=>ring(w+.12,d+.12,w-.62,d-.62,.04,1.16,stone,r));T([4],()=>ring(w-.6,d-.6,w-1.5,d-1.5,.9,0,steel,r));
+T([1],()=>ring(r?5.6:5.4,r?3.6:3.4,0,0,.14,-.14,deck,r));T([6],()=>ring(w-.08,d-.08,w-.6,d-.6,.1,0,steelD,r));T([2,6],()=>ring(w,d,w-.6,d-.6,1.06,.1,paint,r));T([3],()=>ring(w+.12,d+.12,w-.62,d-.62,.04,1.16,stone,r));T([4],()=>ring(w-.6,d-.6,w-1.5,d-1.5,.9,0,steel,r));
 const pw=r?1.9:2.6,ph=pw/3.4;T([8],()=>{if(on(8))add(new THREE.PlaneGeometry(pw,ph),brand(pw,ph),0,.62,d/2+.004);});
 T([5],()=>{const bt=S.roof?2.5:2.3;box(1.4,1.0,.45,paint,0,0,0);box(1.42,.04,.47,stone,0,1.0,0);[-.73,.73].forEach(x=>box(.06,bt,.47,paint,x,0,0));[1.45,1.9].forEach(y=>box(1.4,.04,.42,stone,0,y,0));if(!S.roof)box(1.52,.08,.49,paint,0,2.3,0);
 [1.49,1.94].forEach(y=>{for(let i=0;i<6;i++){const x=-.5+i*.2;cyl(.035,.22,bottle,x,y,0);cyl(.013,.08,bottle,x,y+.22,0);}});});
@@ -381,7 +384,7 @@ T([18],()=>{if(on(18))box(.4,.3,.35,steel,.62,.9,-zs);});
 T([22],()=>{if(on(22)){box(.6,.75,.03,steelD,.75,.06,-zi+.015);box(.42,.03,.04,chrome,.75,.72,-zi+.04);}});
 T([15],()=>{if(on(15)){box(.6,.62,.03,steelD,-.55,.12,-zi+.015);box(.4,.03,.04,chrome,-.55,.62,-zi+.04);}});
 T([14],()=>{if(on(14))[-.65,-.02].forEach(x=>{box(.6,.62,.03,steelD,x,.12,zi-.015);box(.4,.03,.04,chrome,x,.62,zi-.04);});});
-T([25],()=>{if(on(25)){box(.5,.75,.03,steelD,.72,.06,zi-.015);box(.36,.03,.04,chrome,.72,.72,zi-.04);}});
+T([25],()=>{if(false){box(.5,.75,.03,steelD,.72,.06,zi-.015);box(.36,.03,.04,chrome,.72,.72,zi-.04);}});
 T([24],()=>{if(on(24)){const hx=(w-1.5)/2-.45;box(.42,.9,.42,white,hx,0,0);box(.3,.2,.3,blue,hx,.9,0);}});
 if(on(11)){T([11,12],()=>{const pts=r?[[-.9,zw],[.9,zw],[-.9,-zw],[.9,-zw],[w/2-.15,0],[-w/2+.15,0]]:[[-w/2+.15,zw],[w/2-.15,zw],[-w/2+.15,-zw],[w/2-.15,-zw]];pts.forEach(([x,z])=>cyl(.08,1.3,paint,x,1.2,z));});T([11,13],()=>ring(r?5.4:5.2,r?3.4:3.2,0,0,.3,2.5,paint,r));}
 T([7],()=>{if(on(7))add(new THREE.CylinderGeometry(.02,.02,r?1.8:4.0,16).rotateZ(Math.PI/2),chrome,0,.25,-(d/2+.1));});
